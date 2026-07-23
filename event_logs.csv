@@ -1,0 +1,38 @@
+id,timestamp_logged,event,note,operator,start_time,end_time,reading_id_start,reading_id_end
+1,5/3/2026 10:30,Feeding,Morning feeding - 1 spoon,Ahmed Al Khaldi,2026-05-03 10:30:00,2026-05-03 11:00:00,32410,32686
+2,5/3/2026 14:00,Other,Hot sunny day - increased aeration,Ahmed Al Khaldi,2026-05-03 14:00:00,2026-05-03 14:54:00,34349,34844
+3,5/5/2026 3:45,Critical DO Alert,DO dropped below 3.0 mg/L. Cause: Aerator malfunction during night. Min DO: 2.1 mg/L at ~04:45,System Alert,2026-05-05 03:30:00,2026-05-05 06:00:00,55108,56492
+4,5/5/2026 4:00,Emergency Response,Emergency aeration activated. Monitoring DO recovery.,Ahmed Al Khaldi,2026-05-05 04:00:00,2026-05-05 06:00:00,55386,56492
+5,5/7/2026 14:00,Water Change: 50%,Changed: 50%. Routine,Ahmed Al Khaldi,2026-05-07 14:00:00,2026-05-07 14:27:00,87492,87740
+6,5/8/2026 10:00,Other,Cool overcast weather - good conditions,Ahmed Al Khaldi,2026-05-08 10:00:00,2026-05-08 10:51:00,98563,99032
+7,5/10/2026 11:00,Feeding,Morning feeding,Ahmed Al Khaldi,2026-05-10 11:00:00,2026-05-10 11:07:00,125699,125762
+8,5/12/2026 4:00,POWER OUTAGE,CRITICAL: Power outage - complete system failure. DO dropped to 0 mg/L. Aerator and all equipment offline. Duration: 3 hours.,System Alert,2026-05-12 04:00:00,2026-05-12 07:00:00,148392,150051
+9,5/12/2026 7:00,Power Restored,Power restored after 3 hour outage. Aerator restarted. Emergency aeration at maximum.,System Alert,2026-05-12 07:00:00,2026-05-12 08:00:00,150052,150606
+10,5/12/2026 7:15,Emergency Water Change,Emergency 80% water change after power outage. Fish were gasping at surface. DO recovering.,Ahmed Al Khaldi,2026-05-12 07:15:00,2026-05-12 08:00:00,150192,150606
+11,5/14/2026 15:30,Water Change: 70%,Changed: 70%. Pre-heat wave prep,Ahmed Al Khaldi,2026-05-14 15:30:00,2026-05-14 15:47:00,181353,181507
+12,5/15/2026 11:00,Other,Heat wave warning - monitoring closely,Ahmed Al Khaldi,2026-05-15 11:00:00,2026-05-15 11:48:00,192145,192588
+13,5/16/2026 9:00,Other,Heat wave peak - added shade cover,Ahmed Al Khaldi,2026-05-16 09:00:00,2026-05-16 09:21:00,204330,204522
+14,5/17/2026 10:00,Feeding,Light feeding due to heat,Ahmed Al Khaldi,2026-05-17 10:00:00,2026-05-17 10:26:00,218179,218418
+15,5/19/2026 3:00,Critical DO Alert,DO dropped below 3.0 mg/L. Cause: Overcrowding stress - high oxygen consumption. Min DO: 2.5 mg/L at ~03:45,System Alert,2026-05-19 02:45:00,2026-05-19 04:45:00,240741,241846
+16,5/19/2026 3:15,Emergency Response,Emergency aeration activated. Monitoring DO recovery.,Ahmed Al Khaldi,2026-05-19 03:15:00,2026-05-19 04:45:00,241018,241846
+17,5/21/2026 13:00,Water Change: 60%,Changed: 60%. Post-heat wave,Ahmed Al Khaldi,2026-05-21 13:00:00,2026-05-21 13:21:00,273000,273192
+18,5/22/2026 8:30,Fish Mortality,One tilapia found dead - removed from tank. Possible disease or stress from recent heat wave. Other fish appear healthy.,Ahmed Al Khaldi,2026-05-22 08:30:00,2026-05-22 09:25:00,283803,284310
+19,5/23/2026 9:00,Water Change: 80%,Changed: 80%. After fish mortality - precautionary,Ahmed Al Khaldi,2026-05-23 09:00:00,2026-05-23 09:17:00,297377,297532
+20,5/23/2026 10:00,Other,Post-mortality observation - remaining fish behaving normally,Ahmed Al Khaldi,2026-05-23 10:00:00,2026-05-23 10:36:00,297931,298262
+21,5/24/2026 11:30,Feeding,Resumed normal feeding,Ahmed Al Khaldi,2026-05-24 11:30:00,2026-05-24 11:44:00,312046,312174
+22,5/27/2026 5:30,Critical DO Alert,DO dropped below 3.0 mg/L. Cause: Aerator pipe disconnected. Min DO: 2.9 mg/L at ~06:00,System Alert,2026-05-27 05:15:00,2026-05-27 06:45:00,348465,349294
+23,5/27/2026 5:45,Emergency Response,Emergency aeration activated. Monitoring DO recovery.,Ahmed Al Khaldi,2026-05-27 05:45:00,2026-05-27 06:45:00,348742,349294
+24,5/28/2026 14:30,Water Change: 80%,Changed: 80%. Post-crisis,Ahmed Al Khaldi,2026-05-28 14:30:00,2026-05-28 14:54:00,366880,367100
+25,5/30/2026 7:00,Other,Rain overnight - excellent water quality,Ahmed Al Khaldi,2026-05-30 07:00:00,2026-05-30 07:30:00,389305,389582
+26,5/31/2026 10:15,Feeding,Morning feeding - 1 spoon,Ahmed Al Khaldi,2026-05-31 10:15:00,2026-05-31 10:36:00,404399,404591
+27,6/3/2026 3:15,Critical DO Alert,DO dropped below 3.0 mg/L. Cause: Overfeeding led to oxygen depletion. Min DO: 1.5 mg/L at ~04:45,System Alert,2026-06-03 03:00:00,2026-06-03 06:30:00,440247,442187
+28,6/3/2026 3:30,Emergency Response,Emergency aeration activated. Monitoring DO recovery.,Ahmed Al Khaldi,2026-06-03 03:30:00,2026-06-03 06:30:00,440523,442187
+29,6/4/2026 15:00,Water Change: 90%,Changed: 90%. Emergency after DO crisis,Ahmed Al Khaldi,2026-06-04 15:00:00,2026-06-04 15:09:00,460191,460273
+30,6/7/2026 11:00,Feeding,Morning feeding,Ahmed Al Khaldi,2026-06-07 11:00:00,2026-06-07 11:09:00,497861,497942
+31,6/8/2026 12:00,Other,Hot afternoon - increased monitoring,Ahmed Al Khaldi,2026-06-08 12:00:00,2026-06-08 12:11:00,511706,511806
+32,6/10/2026 4:30,POWER OUTAGE,CRITICAL: Power outage during early morning - extended. DO dropped to 0 mg/L. Aerator and all equipment offline. Duration: 5 hours.,System Alert,2026-06-10 04:30:00,2026-06-10 09:30:00,534143,536912
+33,6/10/2026 9:30,Power Restored,Power restored after 5 hour outage. Aerator restarted. Emergency aeration at maximum.,System Alert,2026-06-10 09:30:00,2026-06-10 10:30:00,536913,537467
+34,6/10/2026 9:45,Emergency Water Change,Emergency 80% water change after power outage. Fish were gasping at surface. DO recovering.,Ahmed Al Khaldi,2026-06-10 09:45:00,2026-06-10 10:30:00,537052,537467
+35,6/11/2026 14:00,Water Change: 70%,Changed: 70%. Post-crisis,Ahmed Al Khaldi,2026-06-11 14:00:00,2026-06-11 14:21:00,552696,552889
+36,6/14/2026 10:30,Feeding,Morning feeding,Ahmed Al Khaldi,2026-06-14 10:30:00,2026-06-14 10:50:00,590644,590828
+37,6/16/2026 9:00,"Fish Weight: 5 fish, avg 128.4g","Weights: F1:135g, F2:122g, F3:130g, F4:125g, F5:130g | Avg: 128.4g | Total: 642g. One fish lost on May 22.",Ahmed Al Khaldi,2026-06-16 09:00:00,2026-06-16 09:28:00,616395,616652

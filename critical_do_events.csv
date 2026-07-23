@@ -1,0 +1,7 @@
+event_number,date,start_time,end_time,duration_hours,minimum_do_mgL,min_do_timestamp,cause,action_taken,recovery_time_min,do_before_event,reading_id_start,reading_id_end
+1,5/5/2026,3:30,6:00,2.5,1.88,5/5/2026 4:44,Aerator malfunction during night,Emergency aeration activated,33,7.31,55108,56492
+2,5/12/2026,4:00,7:00,3,0,5/12/2026 4:00,Power outage - complete system failure,Power restored + Emergency water change 80%,180,7.74,148392,150051
+3,5/19/2026,2:45,4:45,2,2.29,5/19/2026 3:46,Overcrowding stress - high oxygen consumption,Emergency aeration activated,24,7.23,240741,241846
+4,5/27/2026,5:15,6:45,1.5,2.66,5/27/2026 5:59,Aerator pipe disconnected,Emergency aeration activated,16,8.17,348465,349294
+5,6/3/2026,3:00,6:30,3.5,1.5,6/3/2026 4:41,Overfeeding led to oxygen depletion,Emergency aeration activated,55,7.33,440247,442187
+6,6/10/2026,4:30,9:30,5,0,6/10/2026 4:30,Power outage during early morning - extended,Power restored + Emergency water change 80%,300,8.05,534143,536912

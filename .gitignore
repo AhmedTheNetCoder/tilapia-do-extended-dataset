@@ -1,0 +1,6 @@
+# Email drafts (not part of dataset)
+Response_Email_*.txt
+
+# OS files
+.DS_Store
+Thumbs.db
