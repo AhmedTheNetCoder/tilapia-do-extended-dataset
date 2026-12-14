@@ -112,8 +112,8 @@ This extended dataset was collected during the continued field deployment follow
 | start_time | time | Event start time |
 | end_time | time | Event end time |
 | duration_hours | float | Duration in hours |
-| minimum_do_mgL | float | Minimum DO reached (mg/L) - verified from raw data |
-| min_do_timestamp | datetime | Exact timestamp of minimum DO |
+| minimum_do_mgL | float | Minimum measured DO (mg/L); `0` is a missing-data placeholder for outage events 2 and 6 |
+| min_do_timestamp | datetime | Timestamp of minimum measured DO; not a measurement timestamp for outage events 2 and 6 |
 | cause | string | Root cause of the event |
 | action_taken | string | Response action |
 | recovery_time_min | int | Minutes to recover to 5.0 mg/L (safe level) |
@@ -128,11 +128,11 @@ This extended dataset was collected during the continued field deployment follow
 | Event | Date | Type | Min DO | Duration | Cause |
 |-------|------|------|--------|----------|-------|
 | 1 | 2026-05-05 | Low-DO Alert | 1.88 mg/L | 2.5 h | Aerator malfunction |
-| 2 | 2026-05-12 | Power Outage | 0.00 mg/L | 3.0 h | Complete system failure |
+| 2 | 2026-05-12 | Power Outage | N/A (sensor offline) | 3.0 h | Complete system failure |
 | 3 | 2026-05-19 | Low-DO Alert | 2.29 mg/L | 2.0 h | Overcrowding stress |
 | 4 | 2026-05-27 | Low-DO Alert | 2.66 mg/L | 1.5 h | Aerator pipe disconnected |
 | 5 | 2026-06-03 | Low-DO Alert | 1.50 mg/L | 3.5 h | Overfeeding |
-| 6 | 2026-06-10 | Power Outage | 0.00 mg/L | 5.0 h | Extended power failure |
+| 6 | 2026-06-10 | Power Outage | N/A (sensor offline) | 5.0 h | Extended power failure |
 
 ---
 
@@ -165,7 +165,8 @@ This extended dataset was collected during the continued field deployment follow
 ## Data Quality Notes
 
 ### 1. Missing Data
-- Power outages (May 12 and June 10) caused data gaps
+- **Power outages are missing measurements, not low-oxygen events.** No valid dissolved-oxygen readings were collected on 12 May 2026, 04:00–07:00, or 10 June 2026, 04:30–09:30 (Oman time, UTC+4; end times excluded). See [Table 12 in the paper](https://www.mdpi.com/1424-8220/26/13/4242#table_body_display_sensors-26-04242-t012).
+- The event CSV stores `0` for the outage minima, and some five-minute rows contain zeros even when `valid_window = 1`. Treat dissolved oxygen as missing during these intervals. Exclude them when scoring low-oxygen alerts, and do not calculate changes across the gaps.
 - `valid_window = 0` indicates potentially unreliable readings
 - `reading_count < 30` suggests incomplete 5-minute windows
 
